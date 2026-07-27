@@ -1,0 +1,39 @@
+.stl{
+    justify-content: center;
+    align-content: center;
+    display: grid;
+    background-color: rgb(234, 180, 180);
+    row-gap: 20px;
+    padding: 50px;
+    height: 300px;
+    width: 800px;
+    grid-template-columns: 350px 350px;
+    grid-template-rows: 110px 110px ;                                
+    column-gap: 20PX;
+    
+  
+}
+.st1{
+    
+    background-color: rgb(180, 197, 234);
+    
+}
+.st2{
+    
+    background-color: rgb(42, 163, 40);
+    grid-row: 1/2;
+    
+    
+}
+.st3{
+    
+    background-color: rgb(39, 73, 147);
+   
+    grid-column: 2/1;
+}
+.st4{
+    
+    background-color: rgb(223, 93, 38);
+    
+    
+}
